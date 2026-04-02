@@ -1,0 +1,104 @@
+/* ===============================
+   GENERAL STYLING
+=============================== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* ===============================
+   NAVBAR
+=============================== */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.nav-link {
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* Active menu highlight */
+.nav-link.active {
+  color: #ffc107 !important;
+  font-weight: bold;
+}
+
+/* ===============================
+   LOGIN PAGE
+=============================== */
+.card {
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(117, 28, 28, 0.1);
+}
+
+.card h3 {
+  font-weight: bold;
+}
+
+/* ===============================
+   HOME / PROFILE PAGE
+=============================== */
+.card p {
+  margin: 0;
+  color: #295f8e;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+/* ===============================
+   GALLERY (CAROUSEL)
+=============================== */
+.carousel img {
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ===============================
+   BOOKING FORM
+=============================== */
+form {
+  max-width: 500px;
+}
+
+input, button {
+  border-radius: 8px !important;
+}
+
+/* Range slider styling */
+.form-range {
+  cursor: pointer;
+}
+
+/* ===============================
+   BUTTON STYLING
+=============================== */
+.btn {
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+=============================== */
+@media (max-width: 768px) {
+  .carousel img {
+    height: 250px;
+  }
+
+  .card {
+    margin-bottom: 15px;
+  }
+}
